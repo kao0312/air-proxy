@@ -1,0 +1,8 @@
+data/
+*.exe
+*.exe~
+.env
+.git/
+.github/
+.claude/
+docs/
